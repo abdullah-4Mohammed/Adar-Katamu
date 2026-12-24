@@ -4,10 +4,6 @@ Data masking for people who use AI assistants.
 
 Adar-Katamu is a privacy layer that sits between you and your AI assistant. It hides sensitive details before the AI sees them, then puts the real details back in your answer. It was created by Abdullah Mohammed under the Adar AI & Cloud Solutions name.
 
-# Status
-
-Adar-Katamu is in development and testing. It has not been released yet.
-
 # What Adar-Katamu Does
 
 You work with your AI assistant as usual. Katamu masks the sensitive details in what you send, and the answer comes back to you with the real details in place. If something cannot be masked, Katamu holds it back unless you choose to send it.
